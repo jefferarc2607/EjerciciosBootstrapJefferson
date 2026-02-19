@@ -1,0 +1,92 @@
+body {
+            background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url('background.jpg');
+            background-size: cover;
+            background-attachment: fixed;
+            background-position: center;
+            color: white;
+            min-height: 100vh;
+        }
+        
+        .navbar {
+            background-color: rgba(1, 18, 43, 0.9) !important;
+            border-bottom: 2px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .navbar-dark .navbar-nav .nav-link {
+            color: white !important;
+        }
+        
+        .table {
+            color: white;
+            background-color: rgba(0, 0, 0, 0.5);
+        }
+        
+        .table-striped tbody tr:nth-of-type(odd) {
+            background-color: rgba(255, 255, 255, 0.1);
+        }
+        
+        .thead-dark {
+            background-color: #0047AB;
+            color: white;
+        }
+        
+        .nav-tabs .nav-link {
+            color: white;
+            background-color: rgba(0, 71, 171, 0.5);
+            border: none;
+            margin-right: 5px;
+        }
+        
+        .nav-tabs .nav-link.active {
+            background-color: #0047AB;
+            color: white;
+        }
+        
+        .tab-content {
+            background-color: rgba(0, 0, 0, 0.5);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            color: white;
+        }
+        
+        .list-group-item {
+            background-color: rgba(0, 0, 0, 0.5);
+            color: white;
+            border-color: rgba(255, 255, 255, 0.2);
+        }
+        
+        .btn-primary {
+            background-color: #0047AB;
+            border-color: #0047AB;
+        }
+        
+        .btn-primary:hover {
+            background-color: #003380;
+        }
+        
+        .btn-outline-light {
+            color: white;
+            border-color: white;
+        }
+        
+        .btn-outline-light:hover {
+            background-color: rgba(255, 255, 255, 0.2);
+        }
+        
+        footer {
+            background-color: rgba(0, 0, 0, 0.7) !important;
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        h1, h2, h3, h4, p {
+            color: white;
+        }
+        
+        .form-control {
+            background-color: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            color: white;
+        }
+        
+        .form-control::placeholder {
+            color: rgba(255, 255, 255, 0.6);
+        }

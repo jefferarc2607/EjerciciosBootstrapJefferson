@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/index.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
+    <title>Liga Pepsi El Salvador</title>  
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="img/iconnav.jpg" width="30" height="30" class="d-inline-block align-top" alt="Logo">
+                Liga Pepsi
+            </a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mr-auto">
+                    <li class="nav-item active">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="equipos.html">Equipos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="boletos.html">Boletos</a>
+                    </li>
+                </ul>
+                <form class="form-inline" style="padding-left: 10px;">
+                    <input class="form-control mr-sm-2" type="search" placeholder="Buscar equipo...">
+                </form>
+                <form class="form-inline" style="padding-left: 10px;">
+                    <button class="btn btn-outline-light" type="submit">Buscar</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+    <div class="container mt-4">
+        <div class="row">
+            <div class="col-12 text-center mb-4">
+                <h1>Bienvenidos a la Liga Pepsi</h1>
+                <p class="lead">La emoción del fútbol salvadoreño en un solo lugar</p>
+                <img src="img/Logo_Liga_Pepsi.png" alt="Logo Liga" style="height: 300px; filter: brightness(-10) invert(1);" class="my-3">
+            </div>
+        </div>
+        <div class="row mb-4">
+            <div class="col-12">
+                <h3>Acciones rápidas:</h3>
+                <button type="button" class="btn btn-primary">Calendario</button>
+                <button type="button" class="btn btn-success">Resultados</button>
+                <button type="button" class="btn btn-info">Tabla de posiciones</button>
+                <button type="button" class="btn btn-warning">Goleadores</button>
+                <button type="button" class="btn btn-danger">Noticias</button>
+                <button type="button" class="btn btn-secondary">Estadísticas</button>
+            </div>
+        </div>
+        <div class="row mb-4">
+            <div class="col-12">
+                <h3>Filtrar equipos por zona:</h3>
+                <div class="dropdown">
+                    <button class="btn btn-primary dropdown-toggle" type="button" data-toggle="dropdown">
+                        Selecciona una zona
+                    </button>
+                    <div class="dropdown-menu">
+                        <a class="dropdown-item" href="#">Zona Occidental</a>
+                        <a class="dropdown-item" href="#">Zona Central</a>
+                        <a class="dropdown-item" href="#">Zona Oriental</a>
+                        <a class="dropdown-item" href="#">Zona Metropolitana</a>
+                        <div class="dropdown-divider"></div>
+                        <a class="dropdown-item" href="#">Ver todos</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <h3 class="mb-3">Equipos destacados de la temporada</h3>
+        <div class="row">
+            <div class="col-sm-6 col-md-4 mb-4">
+                <div class="card h-100">
+                    <img src="img/cdaguila.png" class="card-img-top p-3" style="height: 200px; object-fit: contain; filter: brightness(-10) invert(1);" alt="Águila">
+                    <div class="card-body">
+                        <h5 class="card-title">C.D. Águila</h5>
+                        <p class="card-text">El equipo migueleño, uno de los más grandes del país. 16 títulos de liga.</p>
+                        <a href="equipos.html" class="btn btn-primary">Ver detalles</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-6 col-md-4 mb-4">
+                <div class="card h-100">
+                    <img src="img/cdfas.png" class="card-img-top p-3" style="height: 200px; object-fit: contain; filter: brightness(-10) invert(1);" alt="FAS">
+                    <div class="card-body">
+                        <h5 class="card-title">C.D. FAS</h5>
+                        <p class="card-text">El equipo santaneco, el más ganador de la historia con 19 títulos.</p>
+                        <a href="equipos.html" class="btn btn-primary">Ver detalles</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-6 col-md-4 mb-4">
+                <div class="card h-100">
+                    <img src="img/alianzafc.png" class="card-img-top p-3" style="height: 200px; object-fit: contain; filter: brightness(-10) invert(1);" alt="Alianza">
+                    <div class="card-body">
+                        <h5 class="card-title">Alianza F.C.</h5>
+                        <p class="card-text">El equipo capitalino, tricampeón del fútbol salvadoreño.</p>
+                        <a href="equipos.html" class="btn btn-primary">Ver detalles</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row mt-4">
+            <div class="col-12">
+                <div class="alert alert-info">
+                    <h4>Jornada 12 - Próximos partidos</h4>
+                    <p>Águila vs FAS | Sábado 3:00 PM</p>
+                    <p>Alianza vs Metapán | Domingo 3:30 PM</p>
+                    <p>Hércules vs Platense | Domingo 3:30 PM</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer class="text-white text-center py-3 mt-4">
+        <div class="container">
+            <p class="mb-0">© 2026 Liga Pepsi El Salvador</p>
+        </div>
+    </footer>
+
+</body>
+</html>

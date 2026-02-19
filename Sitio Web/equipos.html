@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="css/equipos.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
+    <title>Equipos - Liga Pepsi</title>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="img/iconnav.jpg" width="30" height="30" class="d-inline-block align-top" alt="Logo">
+                Liga Pepsi
+            </a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mr-auto">
+                    <li class="nav-item active">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="equipos.html">Equipos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="boletos.html">Boletos</a>
+                    </li>
+                </ul>
+                <form class="form-inline" style="padding-left: 10px;">
+                    <input class="form-control mr-sm-2" type="search" placeholder="Buscar equipo...">
+                </form>
+                <form class="form-inline" style="padding-left: 10px;">
+                    <button class="btn btn-outline-light" type="submit">Buscar</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-4">
+        <h1 class="text-center mb-4" style="color: white;">Equipos de la Liga Pepsi</h1>
+        
+        <!-- PESTAÑAS -->
+        <div class="row mb-4">
+            <div class="col-12">
+                <ul class="nav nav-tabs" id="equiposTabs" role="tablist">
+                    <li class="nav-item">
+                        <a class="nav-link active" id="tabla-tab" data-toggle="tab" href="#tabla" role="tab">Tabla de posiciones</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" id="equipos-tab" data-toggle="tab" href="#equipos" role="tab">Lista de equipos</a>
+                    </li>
+                </ul>
+                
+                <div class="tab-content p-3 rounded-bottom">
+                    
+                    <!-- TABLA DE POSICIONES -->
+                    <div class="tab-pane fade show active" id="tabla" role="tabpanel">
+                        <h4>Tabla de posiciones - Clausura 2026</h4>
+                        <div class="table-responsive">
+                            <table class="table table-striped table-bordered">
+                                <thead class="thead-dark">
+                                    <tr>
+                                        <th>#</th><th>Equipo</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th><th>Pts</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr><td>1</td><td>Alianza F.C.</td><td>11</td><td>8</td><td>2</td><td>1</td><td>25</td><td>8</td><td>+17</td><td>26</td></tr>
+                                    <tr><td>2</td><td>C.D. FAS</td><td>11</td><td>7</td><td>3</td><td>1</td><td>22</td><td>10</td><td>+12</td><td>24</td></tr>
+                                    <tr><td>3</td><td>C.D. Águila</td><td>11</td><td>6</td><td>4</td><td>1</td><td>18</td><td>9</td><td>+9</td><td>22</td></tr>
+                                    <tr><td>4</td><td>Hércules</td><td>11</td><td>5</td><td>3</td><td>3</td><td>15</td><td>12</td><td>+3</td><td>18</td></tr>
+                                    <tr><td>5</td><td>Isidro Metapán</td><td>11</td><td>4</td><td>4</td><td>3</td><td>14</td><td>13</td><td>+1</td><td>16</td></tr>
+                                    <tr><td>6</td><td>Platense</td><td>11</td><td>4</td><td>2</td><td>5</td><td>12</td><td>16</td><td>-4</td><td>14</td></tr>
+                                    <tr><td>7</td><td>Municipal Limeño</td><td>11</td><td>3</td><td>4</td><td>4</td><td>11</td><td>15</td><td>-4</td><td>13</td></tr>
+                                    <tr><td>8</td><td>Firpo</td><td>11</td><td>3</td><td>3</td><td>5</td><td>10</td><td>16</td><td>-6</td><td>12</td></tr>
+                                    <tr><td>9</td><td>Inter FA</td><td>11</td><td>2</td><td>4</td><td>5</td><td>9</td><td>15</td><td>-6</td><td>10</td></tr>
+                                    <tr><td>10</td><td>Cacahuatique</td><td>11</td><td>2</td><td>3</td><td>6</td><td>8</td><td>17</td><td>-9</td><td>9</td></tr>
+                                    <tr><td>11</td><td>Zacatecoluca FC</td><td>11</td><td>1</td><td>4</td><td>6</td><td>7</td><td>16</td><td>-9</td><td>7</td></tr>
+                                    <tr><td>12</td><td>Fuerte San Francisco</td><td>11</td><td>1</td><td>2</td><td>8</td><td>6</td><td>20</td><td>-14</td><td>5</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    
+                    <!-- LISTA DE EQUIPOS -->
+                    <div class="tab-pane fade" id="equipos" role="tabpanel">
+                        <h4>Equipos participantes 2026</h4>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <ul class="list-group">
+                                    <li class="list-group-item"><strong>Alianza F.C.</strong> (San Salvador) - 16 títulos</li>
+                                    <li class="list-group-item"><strong>C.D. FAS</strong> (Santa Ana) - 19 títulos</li>
+                                    <li class="list-group-item"><strong>C.D. Águila</strong> (San Miguel) - 16 títulos</li>
+                                    <li class="list-group-item"><strong>Hércules</strong> (San Salvador)</li>
+                                    <li class="list-group-item"><strong>Isidro Metapán</strong> (Metapán) - 10 títulos</li>
+                                    <li class="list-group-item"><strong>Platense</strong> (Zacatecoluca) - 1 título</li>
+                                </ul>
+                            </div>
+                            <div class="col-md-6">
+                                <ul class="list-group">
+                                    <li class="list-group-item"><strong>Municipal Limeño</strong> (Santa Rosa de Lima)</li>
+                                    <li class="list-group-item"><strong>C.D. Luis Ángel Firpo</strong> (Usulután) - 11 títulos</li>
+                                    <li class="list-group-item"><strong>Inter FA</strong> (Santa Tecla)</li>
+                                    <li class="list-group-item"><strong>Cacahuatique</strong> (San Miguel)</li>
+                                    <li class="list-group-item"><strong>Zacatecoluca</strong> (San Salvador)</li>
+                                    <li class="list-group-item"><strong>Fuerte San Francisco</strong> (San Francisco Gotera)</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- BOTONES -->
+        <div class="row mb-4">
+            <div class="col-12 text-center">
+                <button class="btn btn-primary">Calendario completo</button>
+                <button class="btn btn-success">Resultados en vivo</button>
+                <button class="btn btn-info">Estadísticas</button>
+                <button class="btn btn-warning">Goleadores</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="text-white text-center py-3 mt-4">
+        <div class="container">
+            <p class="mb-0">© 2026 Liga Pepsi El Salvador</p>
+        </div>
+    </footer>
+
+</body>
+</html>

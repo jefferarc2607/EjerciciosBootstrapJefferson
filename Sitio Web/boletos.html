@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="css/boletos.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
+    <title>Compra boletos - Liga Pepsi</title>
+    
+</head>
+<body>
+ <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="img/iconnav.jpg" width="30" height="30" class="d-inline-block align-top" alt="Logo">
+                Liga Pepsi
+            </a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mr-auto">
+                    <li class="nav-item active">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="equipos.html">Equipos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="boletos.html">Boletos</a>
+                    </li>
+                </ul>
+                <form class="form-inline" style="padding-left: 10px;">
+                    <input class="form-control mr-sm-2" type="search" placeholder="Buscar equipo...">
+                </form>
+                <form class="form-inline" style="padding-left: 10px;">
+                    <button class="btn btn-outline-light" type="submit">Buscar</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+ <div class="container mt-4">
+        <h1 class="text-center mb-4" style="color: white;">Compra tus boletos</h1>
+        <p class="lead text-center mb-4" style="color: white;">Vive la emoción del fútbol salvadoreño en vivo</p>
+        <div class="row justify-content-center">
+            <div class="col-md-10 col-lg-8">
+                <div class="card">
+                    <div class="card-header">
+                        <h4 class="mb-0">Formulario de compra</h4>
+                    </div>
+                    <div class="card-body">
+                        <form>
+                            <div class="form-group row">
+                                <label for="nombre" class="col-sm-3 col-form-label">Nombre completo</label>
+                                <div class="col-sm-9">
+                                    <input type="text" class="form-control" id="nombre" placeholder="Ej: Juan Pérez">
+                                </div>
+                            </div>
+                            
+                            <div class="form-group row">
+                                <label for="partido" class="col-sm-3 col-form-label">Partido</label>
+                                <div class="col-sm-9">
+                                    <select class="form-control" id="partido">
+                                        <option value="">Elige un partido...</option>
+                                        <option value="aguila-fas">Águila vs FAS - Sábado 3:00 PM</option>
+                                        <option value="alianza-metapan">Alianza vs Metapán - Domingo 3:30 PM</option>
+                                        <option value="once-platense">Hércules vs Platense - Domingo 3:30 PM</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group row">
+                                <label for="cantidad" class="col-sm-3 col-form-label">Cantidad</label>
+                                <div class="col-sm-9">
+                                    <select class="form-control" id="cantidad">
+                                        <option>1 boleto</option>
+                                        <option>2 boletos</option>
+                                        <option>3 boletos</option>
+                                        <option>4 boletos</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group row">
+                                <label for="tipo" class="col-sm-3 col-form-label">Tipo</label>
+                                <div class="col-sm-9">
+                                    <select class="form-control" id="tipo">
+                                        <option>General - $10.00</option>
+                                        <option>Preferente - $20.00</option>
+                                        <option>Platea - $30.00</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group row">
+                                <label for="email" class="col-sm-3 col-form-label">Correo</label>
+                                <div class="col-sm-9">
+                                    <input type="email" class="form-control" id="email" placeholder="ejemplo@correo.com">
+                                </div>
+                            </div>
+                            
+                            <div class="form-group row">
+                                <label class="col-sm-3 col-form-label">Pago</label>
+                                <div class="col-sm-9">
+                                    <div class="form-check form-check-inline">
+                                        <input class="form-check-input" type="radio" name="pago" id="tarjeta" value="tarjeta" checked>
+                                        <label class="form-check-label" for="tarjeta" style="color: black;">Tarjeta</label>
+                                    </div>
+                                    <div class="form-check form-check-inline">
+                                        <input class="form-check-input" type="radio" name="pago" id="efectivo" value="efectivo">
+                                        <label class="form-check-label" for="efectivo" style="color: black;">Efectivo</label>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group row">
+                                <div class="col-sm-9 offset-sm-3">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" id="terminos">
+                                        <label class="form-check-label" for="terminos" style="color: black;">
+                                            Acepto los términos y condiciones
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group row">
+                                <div class="col-sm-9 offset-sm-3">
+                                    <button type="submit" class="btn btn-primary">Comprar</button>
+                                    <button type="reset" class="btn btn-secondary">Limpiar</button>
+                                    <button type="button" class="btn btn-info" data-toggle="modal" data-target="#infoModal">
+                                        Ver mapa
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal -->
+        <div class="modal fade" id="infoModal" tabindex="-1" role="dialog">
+            <div class="modal-dialog" role="document">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title">Mapa del estadio</h5>
+                        <button type="button" class="close" data-dismiss="modal">
+                            <span>&times;</span>
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                        <p><strong>Distribución:</strong></p>
+                        <ul>
+                            <li>General $10 - Zonas norte y sur</li>
+                            <li>Preferente $20 - Zonas este y oeste</li>
+                            <li>Platea $30 - Zona central</li>
+                        </ul>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-primary" data-dismiss="modal">Cerrar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Estadios -->
+        <div class="row mt-5">
+            <div class="col-12">
+                <h3 style="color: white;">Estadios</h3>
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="card">
+                            <div class="card-body">
+                                <h5>Estadio Cuscatlán</h5>
+                                <p>San Salvador - 44,836</p>
+                                <p>Alianza</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card">
+                            <div class="card-body">
+                                <h5>Estadio Oscar Quiteño</h5>
+                                <p>Santa Ana - 15,000</p>
+                                <p>FAS</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card">
+                            <div class="card-body">
+                                <h5>Estadio Barraza</h5>
+                                <p>San Miguel - 12,000</p>
+                                <p>Águila</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="text-white text-center py-3 mt-4">
+        <div class="container">
+            <p class="mb-0">© 2024 Liga Pepsi El Salvador</p>
+        </div>
+    </footer>
+
+</body>
+</html>
